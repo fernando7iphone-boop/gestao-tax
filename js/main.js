@@ -2,7 +2,7 @@
   "use strict";
 
   /* ---------- WhatsApp ---------- */
-  const WA_NUMBER = "5515996671115";
+  const WA_NUMBER = "5515992770670";
   const intro = "Olá! Vim pelo site da Gestão Tax e quero falar com um especialista";
   const WA_MESSAGES = {
     geral: `${intro} sobre o meu caso para agendarmos uma reunião.`,
